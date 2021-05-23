@@ -1,4 +1,4 @@
-The oscilloscope can be visualized in the http://192.168.0.<IPaddress>/Osciloscopio8266.htm address.
+The oscilloscope can be visualized in the <http://192.168.0.<IPaddress>/Osciloscopio8266.htm> address.
 
 It is possible to set the trigger value, its mode (rising or falling), configure the ms/div, and pause the visualization.
 
