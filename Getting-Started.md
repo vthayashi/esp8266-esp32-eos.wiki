@@ -52,7 +52,7 @@
 5. Select the binary file (it is in the same folder where you saved the example with the new name), and click in the "Update" button.
 6. If it is successfull, then in the page http://192.168.0.<IPaddress> you will see the new name in the bottom of the page.
 
-# 3. And then?
+# 4. And then?
 Congratulations, you have setup your development environment and have successfully prepared, connected, and updated an IoT module.
 
 Next steps: check the oscilloscope, status, config (MQTT), log pages to learn about the development tools available.
